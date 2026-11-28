@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Unit5" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sage_green</item>
+        <item name="colorSecondary">@color/muted_orange</item>
+        <item name="android:windowBackground">@color/bg_cream</item>
+        <item name="android:statusBarColor">@color/bg_cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

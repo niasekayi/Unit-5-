@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- DailyFuel Theme Colors -->
+    <color name="bg_cream">#FAF7F2</color>
+    <color name="sage_green">#5B8A72</color>
+    <color name="sage_green_light">#EAF2EC</color>
+    <color name="muted_orange">#E07A5F</color>
+    <color name="muted_orange_light">#FDF0EB</color>
+    <color name="charcoal">#2B2D42</color>
+    <color name="charcoal_secondary">#6C757D</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="divider_color">#E8E5DF</color>
+    <color name="progress_track">#EBE7DF</color>
+
+    <!-- Meal Type Tag Colors -->
+    <color name="breakfast_tag">#E07A5F</color>
+    <color name="breakfast_bg">#FDF0EB</color>
+    <color name="lunch_tag">#5B8A72</color>
+    <color name="lunch_bg">#EAF2EC</color>
+    <color name="dinner_tag">#3D5A80</color>
+    <color name="dinner_bg">#EEF2F6</color>
+    <color name="snack_tag">#9C6644</color>
+    <color name="snack_bg">#F7F0EC</color>
+</resources>
